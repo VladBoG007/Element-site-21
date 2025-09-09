@@ -1,0 +1,26 @@
+body{
+	margin: 100px;
+	background: linear-gradient(to right, #f64f59, #c471ed, #12c2e9);
+	background-size: 400%;
+	animation: gradient 3s ease infinite;
+}
+/*.box{
+	float: left;
+	margin-left: 100px;
+	height: 300px;
+	width: 600px;
+	background: linear-gradient(to right, #f64f59, #c471ed, #12c2e9);
+	background-size: 400%;
+	animation: gradient 3s ease infinite;
+}*/
+@keyframes gradient{
+	0%{
+		background-position: 0% 50%;
+	}
+	50%{
+		background-position: 100% 50%;
+	}
+	100%{
+		background-position: 0% 50%;
+	}
+}
